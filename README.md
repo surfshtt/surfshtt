@@ -1,26 +1,26 @@
-## 👋 Hi, I'm Vlad
+# Hi, I'm Vlad 👋
 
-I'm a fourth-year student at the Minsk College of Business.
+**Java backend developer · Minsk, Belarus**  
+Open to full-time Java backend internships.
 
-### 💻 Tech Stack
-<div>
-  <img src="https://github.com/devicons/devicon/blob/master/icons/java/java-original.svg" title="Java" alt="Java" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/spring/spring-original.svg" title="Spring" alt="Spring" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/mysql/mysql-original.svg" title="MySQL" alt="MySQL" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/postman/postman-original.svg" title="Postman" alt="Postman" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/csharp/csharp-original.svg" title="C#" alt="C#" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/androidstudio/androidstudio-original.svg" title="Android Studio" alt="Android Studio" width="40" height="40"/>
-</div>
+## Featured projects
 
-### 📖 Skills
-- Understanding the principles of **SOLID** and **OOP**
-- Familiar with various **design patterns**
-- Knowledgeable in **ciphers** and **hash algorithms**
+| Project | What to look at |
+| :--- | :--- |
+| **[TaxiApi](https://github.com/surfshtt/TaxiApi)** | Java 17 and Spring Boot backend for a taxi service, with separate trip and rating services, PostgreSQL, Kafka, and integration tests. |
+| **[VinylSwap](https://github.com/surfshtt/VinylSwap)** | A pet project for vinyl record collectors. |
 
-### 🚀 Current Focus
-I'm currently diving into Java backend development and the Spring framework. 
+## Tech stack
 
-### 📫 Contact
-Feel free to reach out:
-- Email: [fk8ghtt@gmail.com](mailto:fk8ghtt@gmail.com)
-- Telegram: [surfshtt](https://t.me/surfshtt)
+- **Backend:** Java 17+, Spring Boot, Spring MVC, Spring Data JPA, Spring Security, REST APIs
+- **Data & messaging:** PostgreSQL, Liquibase, Kafka; familiar with Redis
+- **Testing & tooling:** JUnit 5, Mockito, Docker Compose, Git, Maven, Gradle
+
+## Background
+
+- **BSUIR** · Software Engineering, part-time (2026–present)
+- **Minsk College of Business** · Software for Information Technologies, graduated in 2026
+- **EFCON digital** · Internship
+- **Innowise** · Java development course
+
+**Contact:** [Email](mailto:fk8ghtt@gmail.com) · [Telegram](https://t.me/surfshtt)
