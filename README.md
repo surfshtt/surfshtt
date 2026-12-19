@@ -3,13 +3,6 @@
 **Java backend developer · Minsk, Belarus**  
 Open to full-time Java backend internships.
 
-## Featured projects
-
-| Project | What to look at |
-| :--- | :--- |
-| **[TaxiApi](https://github.com/surfshtt/TaxiApi)** | Java 17 and Spring Boot backend for a taxi service, with separate trip and rating services, PostgreSQL, Kafka, and integration tests. |
-| **[VinylSwap](https://github.com/surfshtt/VinylSwap)** | A pet project for vinyl record collectors. |
-
 ## Tech stack
 
 - **Backend:** Java 17+, Spring Boot, Spring MVC, Spring Data JPA, Spring Security, REST APIs
